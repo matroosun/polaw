@@ -1,0 +1,18 @@
+{
+  "package": "mermaid",
+  "version": "12.3.0",
+  "measuredAt": "2026-11-27T11:28:52.160Z",
+  "entryFile": "mermaid.min.js",
+  "totalBytes": 5538927,
+  "totalMB": 5.282,
+  "files": [
+    {
+      "path": "mermaid.min.js",
+      "bytes": 5537838
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1089
+    }
+  ]
+}

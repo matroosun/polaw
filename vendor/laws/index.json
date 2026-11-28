@@ -1,0 +1,229 @@
+{
+  "version": "6.1.0",
+  "source": "국가법령정보센터(법제처 Open API)",
+  "generatedAt": "2026-11-28T15:23:14.203Z",
+  "packs": [
+    {
+      "slug": "police-duty",
+      "name": "경찰관 직무집행법",
+      "category": "경찰·형사",
+      "summary": "불심검문·보호조치·장비사용 등 경찰 직무의 기본 법률과 시행령",
+      "fetchedAt": "2026-11-28",
+      "totalArticles": 53,
+      "totalChars": 21709,
+      "tiers": [
+        {
+          "tier": "law",
+          "kind": "법률",
+          "lawId": "000985",
+          "mst": "282479",
+          "name": "경찰관 직무집행법",
+          "ministry": "경찰청",
+          "promulgatedDate": "20260106",
+          "effectiveDate": "20260707",
+          "articleCount": 27,
+          "charCount": 11744
+        },
+        {
+          "tier": "decree",
+          "kind": "대통령령",
+          "lawId": "002199",
+          "mst": "287563",
+          "name": "경찰관 직무집행법 시행령",
+          "ministry": "경찰청",
+          "promulgatedDate": "20260630",
+          "effectiveDate": "20260701",
+          "articleCount": 26,
+          "charCount": 9965
+        }
+      ]
+    },
+    {
+      "slug": "crim-proc",
+      "name": "형사소송법",
+      "category": "경찰·형사",
+      "summary": "수사·체포·구속·영장·증거·공판 절차를 규율하는 형사소송법과 규칙",
+      "fetchedAt": "2026-11-28",
+      "totalArticles": 872,
+      "totalChars": 179261,
+      "tiers": [
+        {
+          "tier": "law",
+          "kind": "법률",
+          "lawId": "001671",
+          "mst": "290189",
+          "name": "형사소송법",
+          "ministry": "법무부",
+          "promulgatedDate": "20260929",
+          "effectiveDate": "20261002",
+          "articleCount": 563,
+          "charCount": 114835
+        },
+        {
+          "tier": "rule",
+          "kind": "대법원규칙",
+          "lawId": "005988",
+          "mst": "290807",
+          "name": "형사소송규칙",
+          "ministry": "법원행정처",
+          "promulgatedDate": "20261002",
+          "effectiveDate": "20261002",
+          "articleCount": 309,
+          "charCount": 64426
+        }
+      ]
+    },
+    {
+      "slug": "crim-law",
+      "name": "형법",
+      "category": "경찰·형사",
+      "summary": "범죄의 성립과 형벌, 주요 범죄 유형을 정한 형사 기본법",
+      "fetchedAt": "2026-11-28",
+      "totalArticles": 402,
+      "totalChars": 52375,
+      "tiers": [
+        {
+          "tier": "law",
+          "kind": "법률",
+          "lawId": "001692",
+          "mst": "290185",
+          "name": "형법",
+          "ministry": "법무부",
+          "promulgatedDate": "20260929",
+          "effectiveDate": "20261002",
+          "articleCount": 402,
+          "charCount": 52375
+        }
+      ]
+    },
+    {
+      "slug": "road-traffic",
+      "name": "도로교통법",
+      "category": "교통·생활",
+      "summary": "신호·속도·음주운전·운전면허 등 도로교통 법률·시행령·시행규칙",
+      "fetchedAt": "2026-11-28",
+      "totalArticles": 489,
+      "totalChars": 249974,
+      "tiers": [
+        {
+          "tier": "law",
+          "kind": "법률",
+          "lawId": "001638",
+          "mst": "291133",
+          "name": "도로교통법",
+          "ministry": "경찰청",
+          "promulgatedDate": "20261013",
+          "effectiveDate": "20270414",
+          "articleCount": 208,
+          "charCount": 114160
+        },
+        {
+          "tier": "decree",
+          "kind": "대통령령",
+          "lawId": "003395",
+          "mst": "290387",
+          "name": "도로교통법 시행령",
+          "ministry": "경찰청",
+          "promulgatedDate": "20260929",
+          "effectiveDate": "20261002",
+          "articleCount": 123,
+          "charCount": 60774
+        },
+        {
+          "tier": "rule",
+          "kind": "행정안전부령",
+          "lawId": "007079",
+          "mst": "289009",
+          "name": "도로교통법 시행규칙",
+          "ministry": "경찰청",
+          "promulgatedDate": "20260824",
+          "effectiveDate": "20270101",
+          "articleCount": 158,
+          "charCount": 75040
+        }
+      ]
+    },
+    {
+      "slug": "pipa",
+      "name": "개인정보 보호법",
+      "category": "디지털·행정",
+      "summary": "개인정보 수집·이용·제공·안전조치와 과징금 기준을 정한 법률·시행령",
+      "fetchedAt": "2026-11-28",
+      "totalArticles": 245,
+      "totalChars": 149569,
+      "tiers": [
+        {
+          "tier": "law",
+          "kind": "법률",
+          "lawId": "011357",
+          "mst": "283839",
+          "name": "개인정보 보호법",
+          "ministry": "개인정보보호위원회",
+          "promulgatedDate": "20260310",
+          "effectiveDate": "20260911",
+          "articleCount": 127,
+          "charCount": 74866
+        },
+        {
+          "tier": "decree",
+          "kind": "대통령령",
+          "lawId": "011468",
+          "mst": "291731",
+          "name": "개인정보 보호법 시행령",
+          "ministry": "개인정보보호위원회",
+          "promulgatedDate": "20261110",
+          "effectiveDate": "20261110",
+          "articleCount": 118,
+          "charCount": 74703
+        }
+      ]
+    },
+    {
+      "slug": "labor-standards",
+      "name": "근로기준법",
+      "category": "노동·직장",
+      "summary": "근로계약·임금·근로시간·해고 제한을 정한 노동 기본 법률·시행령·시행규칙",
+      "fetchedAt": "2026-11-28",
+      "totalArticles": 236,
+      "totalChars": 70805,
+      "tiers": [
+        {
+          "tier": "law",
+          "kind": "법률",
+          "lawId": "001872",
+          "mst": "285279",
+          "name": "근로기준법",
+          "ministry": "고용노동부",
+          "promulgatedDate": "20260407",
+          "effectiveDate": "20261008",
+          "articleCount": 133,
+          "charCount": 39521
+        },
+        {
+          "tier": "decree",
+          "kind": "대통령령",
+          "lawId": "003058",
+          "mst": "270551",
+          "name": "근로기준법 시행령",
+          "ministry": "고용노동부",
+          "promulgatedDate": "20250408",
+          "effectiveDate": "20251023",
+          "articleCount": 80,
+          "charCount": 24971
+        },
+        {
+          "tier": "rule",
+          "kind": "고용노동부령",
+          "lawId": "006859",
+          "mst": "269393",
+          "name": "근로기준법 시행규칙",
+          "ministry": "고용노동부",
+          "promulgatedDate": "20250221",
+          "effectiveDate": "20250223",
+          "articleCount": 23,
+          "charCount": 6313
+        }
+      ]
+    }
+  ]
+}

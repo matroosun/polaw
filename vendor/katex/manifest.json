@@ -1,0 +1,103 @@
+{
+  "package": "katex",
+  "version": "0.19.1",
+  "measuredAt": "2026-11-27T11:28:52.153Z",
+  "woff2Count": 20,
+  "woff2Bytes": 259792,
+  "totalBytes": 558773,
+  "totalKB": 545.7,
+  "files": [
+    {
+      "path": "katex.min.js",
+      "bytes": 273081
+    },
+    {
+      "path": "katex.min.css",
+      "bytes": 24793
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1107
+    },
+    {
+      "path": "fonts/KaTeX_AMS-Regular.woff2",
+      "bytes": 28076
+    },
+    {
+      "path": "fonts/KaTeX_Caligraphic-Bold.woff2",
+      "bytes": 6912
+    },
+    {
+      "path": "fonts/KaTeX_Caligraphic-Regular.woff2",
+      "bytes": 6908
+    },
+    {
+      "path": "fonts/KaTeX_Fraktur-Bold.woff2",
+      "bytes": 11348
+    },
+    {
+      "path": "fonts/KaTeX_Fraktur-Regular.woff2",
+      "bytes": 11316
+    },
+    {
+      "path": "fonts/KaTeX_Main-Bold.woff2",
+      "bytes": 25324
+    },
+    {
+      "path": "fonts/KaTeX_Main-BoldItalic.woff2",
+      "bytes": 16780
+    },
+    {
+      "path": "fonts/KaTeX_Main-Italic.woff2",
+      "bytes": 16988
+    },
+    {
+      "path": "fonts/KaTeX_Main-Regular.woff2",
+      "bytes": 26272
+    },
+    {
+      "path": "fonts/KaTeX_Math-BoldItalic.woff2",
+      "bytes": 16400
+    },
+    {
+      "path": "fonts/KaTeX_Math-Italic.woff2",
+      "bytes": 16440
+    },
+    {
+      "path": "fonts/KaTeX_SansSerif-Bold.woff2",
+      "bytes": 12216
+    },
+    {
+      "path": "fonts/KaTeX_SansSerif-Italic.woff2",
+      "bytes": 12028
+    },
+    {
+      "path": "fonts/KaTeX_SansSerif-Regular.woff2",
+      "bytes": 10344
+    },
+    {
+      "path": "fonts/KaTeX_Script-Regular.woff2",
+      "bytes": 9644
+    },
+    {
+      "path": "fonts/KaTeX_Size1-Regular.woff2",
+      "bytes": 5468
+    },
+    {
+      "path": "fonts/KaTeX_Size2-Regular.woff2",
+      "bytes": 5208
+    },
+    {
+      "path": "fonts/KaTeX_Size3-Regular.woff2",
+      "bytes": 3624
+    },
+    {
+      "path": "fonts/KaTeX_Size4-Regular.woff2",
+      "bytes": 4928
+    },
+    {
+      "path": "fonts/KaTeX_Typewriter-Regular.woff2",
+      "bytes": 13568
+    }
+  ]
+}

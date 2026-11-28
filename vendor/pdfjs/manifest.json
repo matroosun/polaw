@@ -1,0 +1,123 @@
+{
+  "package": "pdfjs-dist",
+  "version": "4.10.38",
+  "measuredAt": "2026-11-27T08:16:25.578Z",
+  "coreBytes": 352645,
+  "workerBytes": 1375838,
+  "licenseBytes": 10174,
+  "cmapsCount": 24,
+  "allCmapsCountInPkg": 168,
+  "cmapsBytes": 160402,
+  "totalBytes": 1899059,
+  "totalMB": 1.811,
+  "files": [
+    {
+      "path": "pdf.min.mjs",
+      "bytes": 352645
+    },
+    {
+      "path": "pdf.worker.min.mjs",
+      "bytes": 1375838
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 10174
+    },
+    {
+      "path": "cmaps/Adobe-Korea1-0.bcmap",
+      "bytes": 241
+    },
+    {
+      "path": "cmaps/Adobe-Korea1-1.bcmap",
+      "bytes": 386
+    },
+    {
+      "path": "cmaps/Adobe-Korea1-2.bcmap",
+      "bytes": 391
+    },
+    {
+      "path": "cmaps/Adobe-Korea1-UCS2.bcmap",
+      "bytes": 23293
+    },
+    {
+      "path": "cmaps/KSC-EUC-H.bcmap",
+      "bytes": 1848
+    },
+    {
+      "path": "cmaps/KSC-EUC-V.bcmap",
+      "bytes": 164
+    },
+    {
+      "path": "cmaps/KSC-H.bcmap",
+      "bytes": 1831
+    },
+    {
+      "path": "cmaps/KSC-Johab-H.bcmap",
+      "bytes": 16791
+    },
+    {
+      "path": "cmaps/KSC-Johab-V.bcmap",
+      "bytes": 166
+    },
+    {
+      "path": "cmaps/KSC-V.bcmap",
+      "bytes": 160
+    },
+    {
+      "path": "cmaps/KSCms-UHC-H.bcmap",
+      "bytes": 2787
+    },
+    {
+      "path": "cmaps/KSCms-UHC-HW-H.bcmap",
+      "bytes": 2789
+    },
+    {
+      "path": "cmaps/KSCms-UHC-HW-V.bcmap",
+      "bytes": 169
+    },
+    {
+      "path": "cmaps/KSCms-UHC-V.bcmap",
+      "bytes": 166
+    },
+    {
+      "path": "cmaps/KSCpc-EUC-H.bcmap",
+      "bytes": 2024
+    },
+    {
+      "path": "cmaps/KSCpc-EUC-V.bcmap",
+      "bytes": 166
+    },
+    {
+      "path": "cmaps/UniKS-UCS2-H.bcmap",
+      "bytes": 25783
+    },
+    {
+      "path": "cmaps/UniKS-UCS2-V.bcmap",
+      "bytes": 178
+    },
+    {
+      "path": "cmaps/UniKS-UTF16-H.bcmap",
+      "bytes": 26327
+    },
+    {
+      "path": "cmaps/UniKS-UTF16-V.bcmap",
+      "bytes": 164
+    },
+    {
+      "path": "cmaps/UniKS-UTF32-H.bcmap",
+      "bytes": 26451
+    },
+    {
+      "path": "cmaps/UniKS-UTF32-V.bcmap",
+      "bytes": 168
+    },
+    {
+      "path": "cmaps/UniKS-UTF8-H.bcmap",
+      "bytes": 27790
+    },
+    {
+      "path": "cmaps/UniKS-UTF8-V.bcmap",
+      "bytes": 169
+    }
+  ]
+}

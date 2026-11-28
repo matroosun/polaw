@@ -1,0 +1,20 @@
+{
+  "name": "POLAW — 경찰 형사법 수험서",
+  "short_name": "POLAW",
+  "description": "내 교재를 넣으면 호랑이 교관이 원문에서 가르치고, 문제를 내고, 카드를 만들어 시험 날까지 복습시키는 경찰 수험서",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F4F1EA",
+  "theme_color": "#13264A",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
